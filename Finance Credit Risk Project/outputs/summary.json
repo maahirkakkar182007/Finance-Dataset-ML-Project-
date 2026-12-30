@@ -1,0 +1,357 @@
+{
+  "rows_raw": 5566,
+  "rows_unique": 5500,
+  "duplicates": 66,
+  "default_rate": 0.19727272727272727,
+  "quality_log": [
+    {
+      "Anomaly": "Missing cells, raw",
+      "Count": 2307
+    },
+    {
+      "Anomaly": "Exact duplicate rows",
+      "Count": 66
+    },
+    {
+      "Anomaly": "Formatted income",
+      "Count": 766
+    },
+    {
+      "Anomaly": "Non ISO date strings",
+      "Count": 1650
+    },
+    {
+      "Anomaly": "Employment casing or whitespace",
+      "Count": 1015
+    },
+    {
+      "Anomaly": "Region casing or whitespace",
+      "Count": 1100
+    },
+    {
+      "Anomaly": "Marital typos",
+      "Count": 364
+    },
+    {
+      "Anomaly": "Invalid age",
+      "Count": 27
+    },
+    {
+      "Anomaly": "Invalid credit score",
+      "Count": 22
+    },
+    {
+      "Anomaly": "Date parse failures",
+      "Count": 0
+    }
+  ],
+  "missing": [
+    {
+      "Column": "employment_type",
+      "count": 461,
+      "percent": 8.381818181818183
+    },
+    {
+      "Column": "annual_income",
+      "count": 419,
+      "percent": 7.618181818181818
+    },
+    {
+      "Column": "debt_to_income_ratio",
+      "count": 417,
+      "percent": 7.581818181818181
+    },
+    {
+      "Column": "credit_score",
+      "count": 320,
+      "percent": 5.818181818181818
+    },
+    {
+      "Column": "collateral_value",
+      "count": 241,
+      "percent": 4.381818181818182
+    },
+    {
+      "Column": "education_level",
+      "count": 216,
+      "percent": 3.9272727272727272
+    },
+    {
+      "Column": "years_employed",
+      "count": 211,
+      "percent": 3.8363636363636364
+    },
+    {
+      "Column": "age",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "customer_id",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "loan_term_months",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "loan_amount_requested",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "existing_loans_count",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "num_credit_inquiries_last_6m",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "late_payments_last_12m",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "region",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "marital_status",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "interest_rate",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "num_dependents",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "account_tenure_years",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "previous_default_flag",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "macroeconomic_index",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "application_channel",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "date_of_application",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "credit_risk_score",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "Column": "loan_default",
+      "count": 0,
+      "percent": 0.0
+    }
+  ],
+  "classification": {
+    "Naive Bayes": {
+      "Accuracy": 0.7290909090909091,
+      "Precision": 0.3246753246753247,
+      "Recall": 0.3456221198156682,
+      "F1": 0.33482142857142855,
+      "ROC-AUC": 0.6057481042320116
+    },
+    "Decision Tree": {
+      "Accuracy": 0.7736363636363637,
+      "Precision": 0.30952380952380953,
+      "Recall": 0.11981566820276497,
+      "F1": 0.17275747508305647,
+      "ROC-AUC": 0.5774877225211497
+    },
+    "KNN": {
+      "Accuracy": 0.7818181818181819,
+      "Precision": 0.2830188679245283,
+      "Recall": 0.06912442396313365,
+      "F1": 0.1111111111111111,
+      "ROC-AUC": 0.5284039016549155
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.8009090909090909,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.6214935468214247
+    },
+    "Random Forest": {
+      "Accuracy": 0.8027272727272727,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5842983962298615
+    }
+  },
+  "regression": {
+    "Linear Regression": {
+      "R2": 0.07235189664685315,
+      "RMSE": 10.875072430412175,
+      "MAE": 8.742092215295331
+    },
+    "Random Forest": {
+      "R2": 0.04661239176299503,
+      "RMSE": 11.024915742410382,
+      "MAE": 8.862382020537941
+    },
+    "Decision Tree": {
+      "R2": -0.10034039617648749,
+      "RMSE": 11.844154293081512,
+      "MAE": 9.341785726834267
+    },
+    "KNN": {
+      "R2": -0.10301016409411057,
+      "RMSE": 11.858514388287306,
+      "MAE": 9.476414285714286
+    }
+  },
+  "selected_classifier": "Tuned Naive Bayes",
+  "selected_regressor": "Tuned Linear Regression",
+  "classifier_metrics": {
+    "Accuracy": 0.7290909090909091,
+    "Precision": 0.3246753246753247,
+    "Recall": 0.3456221198156682,
+    "F1": 0.33482142857142855,
+    "ROC-AUC": 0.6057481042320116
+  },
+  "regressor_metrics": {
+    "R2": 0.07235189664685315,
+    "RMSE": 10.875072430412175,
+    "MAE": 8.742092215295331
+  },
+  "class_cv": {
+    "Naive Bayes": 0.29446971552956214,
+    "Decision Tree": 0.1027831550588047,
+    "KNN": 0.08785405269080045,
+    "Logistic Regression": 0.01563002701024294,
+    "Random Forest": 0.0
+  },
+  "reg_cv": {
+    "Linear Regression": 0.07520800060086912,
+    "Random Forest": 0.05028153643111736,
+    "KNN": -0.06438216255262974,
+    "Decision Tree": -0.1391425454630486
+  },
+  "class_rank": {
+    "previous_default_flag": 0.06868183110001445,
+    "employment_type_Unemployed": 0.05877927856349348,
+    "inquiry_debt_interaction": 0.016134950198046106,
+    "debt_to_income_ratio": 0.011585964908194213,
+    "application_channel_Branch": 0.011033276590169172,
+    "age": 0.009672977163840501,
+    "marital_status_Widowed": 0.00967248710597085,
+    "annual_income": 0.009574244043054857,
+    "interest_rate": 0.008048473331103301,
+    "loan_to_income": 0.007881358513222036
+  },
+  "reg_rank": {
+    "previous_default_flag": 0.05846325163408397,
+    "debt_to_income_ratio": 0.04393632451062992,
+    "credit_score": 0.03522822924411941,
+    "employment_type_Unemployed": 0.01709803343025329,
+    "loans_macro_interaction": 0.01638854777349419,
+    "existing_loans_count": 0.012332333993977174,
+    "employment_type_Self-Employed": 0.011579956904156984,
+    "inquiry_debt_interaction": 0.004444917307222939,
+    "region_West": 0.004008852101943216,
+    "application_channel_Online": 0.0034869759921109635
+  },
+  "class_bar": false,
+  "reg_bar": false,
+  "class_forest_tuned": {
+    "Accuracy": 0.8027272727272727,
+    "Precision": 0.5,
+    "Recall": 0.004608294930875576,
+    "F1": 0.0091324200913242,
+    "ROC-AUC": 0.5957747728470704
+  },
+  "class_forest_baseline": {
+    "Accuracy": 0.8027272727272727,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "ROC-AUC": 0.5842983962298615
+  },
+  "reg_baseline": {
+    "R2": 0.07235189664685315,
+    "RMSE": 10.875072430412175,
+    "MAE": 8.742092215295331
+  },
+  "class_baseline": {
+    "Accuracy": 0.7290909090909091,
+    "Precision": 0.3246753246753247,
+    "Recall": 0.3456221198156682,
+    "F1": 0.33482142857142855,
+    "ROC-AUC": 0.6057481042320116
+  },
+  "class_grid": {
+    "model__max_depth": 14,
+    "model__n_estimators": 60
+  },
+  "reg_grid": {
+    "model__max_depth": 6
+  },
+  "class_selected_params": {
+    "priors": null,
+    "var_smoothing": 1e-10
+  },
+  "reg_selected_params": {
+    "copy_X": true,
+    "fit_intercept": true,
+    "n_jobs": null,
+    "positive": false,
+    "tol": 1e-06
+  },
+  "stability": [
+    0.26146788990825687,
+    0.291358024691358,
+    0.2850356294536817,
+    0.21138211382113822,
+    0.2997416020671835
+  ],
+  "seed_scores": {
+    "1": 0.2956120092378753,
+    "2": 0.26433915211970077,
+    "3": 0.295
+  },
+  "balanced": {
+    "Accuracy": 0.6118181818181818,
+    "Precision": 0.27564102564102566,
+    "Recall": 0.5944700460829493,
+    "F1": 0.37664233576642336,
+    "ROC-AUC": 0.6203453872689981
+  },
+  "voting": {
+    "Accuracy": 0.7927272727272727,
+    "Precision": 0.3877551020408163,
+    "Recall": 0.08755760368663594,
+    "F1": 0.14285714285714285,
+    "ROC-AUC": 0.6091612694469525
+  }
+}

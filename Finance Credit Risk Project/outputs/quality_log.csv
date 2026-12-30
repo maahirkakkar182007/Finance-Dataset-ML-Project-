@@ -1,0 +1,11 @@
+Anomaly,Count
+"Missing cells, raw",2307
+Exact duplicate rows,66
+Formatted income,766
+Non ISO date strings,1650
+Employment casing or whitespace,1015
+Region casing or whitespace,1100
+Marital typos,364
+Invalid age,27
+Invalid credit score,22
+Date parse failures,0
